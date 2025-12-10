@@ -27,7 +27,7 @@ function App() {
     setFlashcards([]);
 
     try {
-      const response = await axios.post('http://localhost:3000/generate', { topic });
+      const response = await axios.post('http://localhost:5000/generate', { topic });
       setFlashcards(response.data.flashcards || []);
     } catch (error) {
       console.error('Error generating cards:', error);
