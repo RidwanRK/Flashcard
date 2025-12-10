@@ -15,14 +15,17 @@
   display: inline-flex;
   align-items: center;
   gap: 12px;
+}
+.logo { font-size: 1.6rem; color: #ffffff; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2)); }
+.title {
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  margin: 0;
   background: linear-gradient(90deg, #7aa2ff, #a78bfa, #f472b6, #f59e0b);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
   animation: hueShift 12s linear infinite;
 }
-.logo { font-size: 1.6rem; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.2)); }
-.title { font-size: clamp(1.6rem, 4vw, 2.6rem); margin: 0; }
 .subtitle { opacity: 0.8; margin-top: 6px; }
 
 /* Main container - full width with comfy gutters */
