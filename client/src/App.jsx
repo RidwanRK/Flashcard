@@ -27,8 +27,7 @@ function App() {
     setFlashcards([]);
 
     try {
-      const baseUrl = import.meta.env.VITE_API_URL || '';
-      const response = await axios.post(`${baseUrl}/generate`, { topic });
+      const response = await axios.post('http://localhost:3000/generate', { topic });
       setFlashcards(response.data.flashcards || []);
     } catch (error) {
       console.error('Error generating cards:', error);

@@ -1,16 +1,5 @@
 # React + Vite
-
-This is a simple flashcard app client built with Vite + React.
-
-Deployment notes (Vercel):
-- Set `VITE_API_URL` in Vercel project Environment Variables to your server base URL (e.g. `https://your-server.vercel.app`).
-- The app reads `import.meta.env.VITE_API_URL` and sends requests to `${VITE_API_URL}/generate`.
-- For local development, you can create a `.env` file with `VITE_API_URL=http://localhost:5000`.
-
-Quick start:
-- Install: `npm install`
-- Dev: `npm run dev`
-- Build: `npm run build`
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
 
