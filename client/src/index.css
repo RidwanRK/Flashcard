@@ -1,0 +1,38 @@
+:root {
+  --bg-1: #0f172a; /* slate-900 */
+  --bg-2: #1e293b; /* slate-800 */
+  --bg-3: #0b1020;
+  --fg: rgba(255,255,255,0.92);
+
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: var(--fg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(99,102,241,0.25), transparent 60%),
+    radial-gradient(1200px 600px at 90% -10%, rgba(236,72,153,0.25), transparent 60%),
+    radial-gradient(1000px 400px at 50% 120%, rgba(59,130,246,0.2), transparent 60%),
+    linear-gradient(180deg, var(--bg-1), var(--bg-3));
+  background-attachment: fixed;
+}
+
+* { box-sizing: border-box; }
+
+h1 { line-height: 1.1; }
+
+/* Reset buttons to let component styles take over */
+button { background: none; border: none; padding: 0; }
+button:focus { outline: none; }
