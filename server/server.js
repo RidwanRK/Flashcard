@@ -8,13 +8,13 @@ app.use(express.json());
 app.use(cors());
 
 const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash-lite" });
+const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
 app.post('/generate', async (req, res) => {
     const { topic } = req.body;
 
     try {
-        console.log(`Requesting flashcards for: ${topic} using gemini-2.5-flash-lite`);
+        console.log(`Requesting flashcards for: ${topic} using gemini-2.5-flash`);
 
         const prompt = `
             You are a helpful tutor. Create 5 distinct study flashcards about "${topic}".
